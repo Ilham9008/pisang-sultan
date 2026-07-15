@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pisang Sultan - Pisang Keju & Coklat Paling Sultan!</title>
+
+  <link rel="stylesheet" href="style.css" />
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Playfair+Display:ital,wght@0,700;0,800;1,700&display=swap"
+    rel="stylesheet" />
+</head>
+
+<body>
+
+  <header class="navbar">
+    <div class="container">
+
+      <div class="logo">
+        <img src="logopisang.png" alt="Logo Pisang Sultan" class="logo-img" />
+      </div>
+
+      <input type="checkbox" id="menu-toggle" class="menu-checkbox">
+      <label for="menu-toggle" class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+      <nav>
+        <a href="#tentang">Tentang</a>
+        <a href="#produk">Menu</a>
+        <a href="#galeri">Galeri</a>
+        <a href="#testimoni">Testimoni</a>
+        <a href="#cara-order">Cara Order</a>
+        <a href="#kontak">Kontak</a>
+      </nav>
+
+      <a href="https://wa.me/6285723619656" class="btn btn-wa navbar-wa" target="_blank">
+        Pesan Sekarang 🍌
+      </a>
+    </div>
+  </header>
+
+  <section class="hero" id="beranda">
+    <div class="container">
+      <div class="hero-content">
+
+        <div class="hero-text">
+          <p class="hero-tag">Udah Kenal Pisang Sultan Belum Lu?</p>
+          <h1>Sekali Gigit,<br><span class="highlight">Langsung Ketagihan</span></h1>
+          <p class="subtitle">
+            Pisang goreng crispy lumer keju dan coklat premium —
+            camilan kerajaan yang bikin nagih tiada henti! 👑
+          </p>
+          <div class="hero-buttons">
+            <a href="https://wa.me/6285723619656" class="btn btn-wa" target="_blank">
+              Order via WhatsApp
+            </a>
+            <a href="#produk" class="btn btn-outline">Lihat Menu Sultan</a>
+          </div>
+        </div>
+
+        <img src="logopisang.jpeg" alt="Pisang Sultan Banner" class="hero-banner" />
+
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="tentang">
+    <div class="container">
+      <div class="about-grid">
+
+        <div class="about-images">
+          <img src="logountara.jpeg" alt="Pisang Sultan" class="img-main" />
+          <img src="logountara.jpeg" alt="Proses Pembuatan" class="img-small" />
+
+          <div class="experience-badge">
+            <strong>6+</strong>
+            <span>Tahun<br>Pengalaman</span>
+          </div>
+        </div>
+
+        <div class="about-text">
+          <p class="section-tag">Tentang Kami</p>
+          <h2 class="about-title">Dari Dapur Kami<br><span class="highlight">untuk Lidahmu</span></h2>
+          <p class="about-description">
+            Pisang Sultan hadir sejak 2019 dengan satu misi mulia: menjadikan pisang
+            goreng bukan sekadar jajanan, tapi sebuah pengalaman rasa yang mewah.
+            Dibalut keju leleh dan coklat premium, setiap gigitan adalah surga dunia
+            yang pantas kamu rasakan.
+          </p>
+
+          <ul class="about-checks">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="var(--warna-utama)" stroke-width="3" stroke-linecap="round"
+                stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <span>Pisang Kepok Pilihan, Matang Sempurna</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="var(--warna-utama)" stroke-width="3" stroke-linecap="round"
+                stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <span>Keju & Coklat Premium, Lumer di Mulut</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="var(--warna-utama)" stroke-width="3" stroke-linecap="round"
+                stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <span>Digoreng Crispy, Dijamin Bikin Nagih!</span>
+            </li>
+          </ul>
+
+          <a href="#produk" class="btn btn-outline-dark" style="margin-top: 12px;">Lihat Menu Sultan</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="products" id="produk">
+    <div class="container">
+
+      <p class="section-tag">Menu Pilihan</p>
+      <h2 class="section-title">Menu <span class="highlight">Sultan</span> Kami</h2>
+      <p class="section-subtitle">Crispy di luar, lumer di dalam — kerajaan rasa ada di sini.</p>
+
+      <div class="product-grid">
+
+        <div class="product-card">
+          <div class="product-img-wrapper">
+            <img src="pisangkeju.jpeg" alt="Pisang Keju Sultan" class="product-img" onclick="bukaModal(this.src)" />
+            <div class="product-badge">Terlaris 👑</div>
+          </div>
+          <div class="product-info">
+            <h3>Pisang Keju Sultan</h3>
+            <p>Pisang kepok crispy dibalut keju cheddar leleh mewah. Asin gurih yang bikin kamu minta lagi!</p>
+            <div class="product-footer">
+              <span class="price">Rp 15.000</span>
+              <a href="https://wa.me/6285723619656?text=Halo,%20saya%20mau%20pesan%20Pisang%20Keju%20Sultan!" class="btn-order"
+                target="_blank">Order</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-img-wrapper">
+            <img src="pisangoriginal.jpeg" alt="Pisang Keju Original" class="product-img" onclick="bukaModal(this.src)" />
+          </div>
+          <div class="product-info">
+            <h3>Pisang Keju Original</h3>
+            <p>Keju premium meleleh di atas pisang goreng crispy hangat. Manis romantis yang bikin jatuh cinta!</p>
+            <div class="product-footer">
+              <span class="price">Rp 10.000</span>
+              <a href="https://wa.me/6285723619656?text=Halo,%20saya%20mau%20pesan%20Pisang%20Coklat%20Sultan!" class="btn-order"
+                target="_blank">Order</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-img-wrapper">
+            <img src="pisangdurian.jpeg" alt="Pisang Durian Sultan" class="product-img" onclick="bukaModal(this.src)" />
+            <div class="product-badge new">Baru 🔥</div>
+          </div>
+          <div class="product-info">
+            <h3>Pisang Durian Sultan</h3>
+            <p>Keju + durian sekaligus! Dua kerajaan rasa berpadu dalam satu gigitan paling sultan sedunia.</p>
+            <div class="product-footer">
+              <span class="price">Rp 15.000</span>
+              <a href="https://wa.me/6285723619656?text=Halo,%20saya%20mau%20pesan%20Pisang%20Double%20Sultan!" class="btn-order"
+                target="_blank">Order</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <section class="gallery" id="galeri">
+    <div class="container">
+
+      <p class="section-tag">Galeri</p>
+      <h2 class="section-title">Lihat Kehidupan <span class="highlight">Sultan</span></h2>
+      <p class="section-subtitle">Keju leleh, coklat mengalir, dan kebahagiaan di setiap foto.</p>
+
+      <div class="gallery-grid">
+        <img src="pisang1.jpeg" alt="Galeri Pisang 1" class="gallery-img" onclick="bukaModal(this.src)" />
+        <img src="pisang2.jpeg" alt="Galeri Pisang 2" class="gallery-img" onclick="bukaModal(this.src)" />
+        <img src="pisang3.jpeg" alt="Galeri Pisang 3" class="gallery-img" onclick="bukaModal(this.src)" />
+        <img src="pisang4.jpeg" alt="Galeri Pisang 4" class="gallery-img" onclick="bukaModal(this.src)" />
+        <img src="pisang5.jpeg" alt="Galeri Pisang 5" class="gallery-img" onclick="bukaModal(this.src)" />
+        <img src="pisang6.jpeg" alt="Galeri Pisang 6" class="gallery-img" onclick="bukaModal(this.src)" />
+      </div>
+
+    </div>
+  </section>
+
+  <section class="testimonials" id="testimoni">
+    <div class="container">
+
+      <p class="section-tag">Ulasan Pelanggan</p>
+      <h2 class="section-title">Para Sultan Sudah Bicara 👑</h2>
+      <p class="section-subtitle">Ribuan pelanggan bahagia tidak mungkin salah.</p>
+
+      <div class="testimonial-grid">
+
+        <div class="testimonial-card">
+          <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <blockquote>
+            "Ya Allah, Pisang Double Sultan-nya kebangetan enaknya! Keju sama coklatnya lumer banget,
+            sekali makan langsung ngerasa jadi sultan beneran. Udah jadi camilan wajib keluarga kami!"
+          </blockquote>
+          <div class="reviewer-info">
+            <div class="avatar">SR</div>
+            <div>
+              <div class="reviewer-name">Ucup</div>
+              <div class="reviewer-title">Pelanggan Sultan sejak 2021</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <blockquote>
+            "Awalnya ragu, tapi begitu nyoba Pisang Keju Sultan langsung auto ketagihan!
+            Crispy-nya tahan lama, kejunya melimpah ruah kayak harta sultan. Pesan lagi ah!"
+          </blockquote>
+          <div class="reviewer-info">
+            <div class="avatar">BW</div>
+            <div>
+              <div class="reviewer-name">Yayat</div>
+              <div class="reviewer-title">Pelanggan Sultan sejak 2022</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <blockquote>
+            "Pisang Coklat Sultan ini udah jadi dessert favorit di rumah! Packagingnya
+            rapi, pengirimannya cepet, dan yang paling penting — rasanya juara banget. Sultan abis!"
+          </blockquote>
+          <div class="reviewer-info">
+            <div class="avatar">DF</div>
+            <div>
+              <div class="reviewer-name">Fajar</div>
+              <div class="reviewer-title">Pelanggan Sultan sejak 2023</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <section class="how-to-order" id="cara-order">
+    <div class="container">
+
+      <p class="section-tag">Cara Pesan</p>
+      <h2 class="section-title">Jadi Sultan dalam 3 Langkah 👑</h2>
+      <p class="section-subtitle">Gampang banget, semudah melahap Pisang Sultan!</p>
+
+      <div class="steps-grid">
+
+        <div class="step-card">
+          <div class="step-number">1</div>
+          <div class="step-icon">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="var(--warna-utama)"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+            </svg>
+          </div>
+          <h3>Chat via WhatsApp</h3>
+          <p>Hubungi kami di WhatsApp, pilih menu sultan favoritmu, dan sebutkan jumlah pesanan.</p>
+        </div>
+
+        <div class="step-card">
+          <div class="step-number">2</div>
+          <div class="step-icon">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="var(--warna-utama)"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="1" y="4" width="22" height="16" rx="2" ry="2"></rect>
+              <line x1="1" y1="10" x2="23" y2="10"></line>
+            </svg>
+          </div>
+          <h3>Konfirmasi & Bayar</h3>
+          <p>Kami kirimkan total tagihan + ongkir. Bayar mudah via transfer bank atau e-wallet.</p>
+        </div>
+
+        <div class="step-card">
+          <div class="step-number">3</div>
+          <div class="step-icon">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="var(--warna-utama)"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+              <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+              <line x1="12" y1="22.08" x2="12" y2="12"></line>
+            </svg>
+          </div>
+          <h3>Nikmati Kelezatan!</h3>
+          <p>Pisang Sultan dikemas rapi dan tiba di tanganmu. Estimasi 1–3 hari kerja. Selamat makan sultan! 👑</p>
+        </div>
+
+      </div>
+
+      <div class="order-cta">
+        <a href="https://wa.me/6285723619656?text=Halo,%20saya%20mau%20jadi%20Sultan%20Pisang!" class="btn btn-wa btn-large"
+          target="_blank">
+          🍌 Mulai Order Sekarang!
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="contact" id="kontak">
+    <div class="container">
+
+      <p class="section-tag">Hubungi Kami</p>
+      <h2 class="section-title">Ada Pertanyaan, Sultan?</h2>
+      <p class="section-subtitle">Tim kami siap melayani kerajaan kamu setiap hari!</p>
+
+      <div class="contact-grid">
+
+        <div class="contact-info">
+
+          <div class="contact-item">
+            <div class="contact-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.19 12 19.79 19.79 0 0 1 1.12 3.37 2 2 0 0 1 3.11 1h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+              </svg>
+            </div>
+            <div>
+              <strong>WhatsApp</strong>
+              <a href="https://wa.me/6285723619656" target="_blank">+62 857-2361-9656</a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+            </div>
+            <div>
+              <strong>Instagram</strong>
+              <a href="https://instagram.com/pisangsultan" target="_blank">@pisangsultan</a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+            </div>
+            <div>
+              <strong>Lokasi Kerajaan</strong>
+              <span>Jl. Contoh No. 1, Kota, Provinsi</span>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polyline points="12 6 12 12 16 14"></polyline>
+              </svg>
+            </div>
+            <div>
+              <strong>Jam Buka</strong>
+              <span>Senin – Sabtu: 08.00 – 20.00<br>Minggu: 09.00 – 17.00</span>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="contact-map">
+          <p class="map-title">Temukan Kerajaan Kami di Maps</p>
+          <p class="map-hint">
+            Ganti bagian ini dengan embed Google Maps!<br>
+            Caranya: buka Google Maps → Share → Embed a map → salin kode &lt;iframe&gt;
+          </p>
+          <a href="https://maps.google.com" class="btn-outline-dark" target="_blank">
+            Buka di Google Maps
+          </a>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+
+        <div class="footer-brand-col">
+          <p class="footer-brand">🍌 Pisang Sultan</p>
+          <p class="footer-tagline">Sekali Gigit, Langsung Ketagihan! Pisang keju & coklat paling nagih se-nusantara.</p>
+        </div>
+
+        <div class="footer-links">
+          <a href="#tentang">Tentang Kami</a>
+          <a href="#produk">Menu Sultan</a>
+          <a href="#galeri">Galeri</a>
+          <a href="#kontak">Kontak</a>
+        </div>
+
+        <div class="footer-social">
+          <a href="https://wa.me/6285723619656" target="_blank">WhatsApp</a>
+          <a href="https://instagram.com/pisangsultan" target="_blank">Instagram</a>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Pisang Sultan. Dibuat dengan sepenuh hati oleh [Nama Mahasiswa & NIM]</p>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- Modal untuk Gambar ga usah diotak atik -->
+  <div id="modalGambar" class="modal" onclick="tutupModal()">
+    <span class="modal-close">&times;</span>
+    <img class="modal-content" id="imgModal">
+  </div>
+
+  <script>
+    function bukaModal(src) {
+      document.getElementById("modalGambar").style.display = "flex";
+      document.getElementById("imgModal").src = src;
+    }
+    function tutupModal() {
+      document.getElementById("modalGambar").style.display = "none";
+    }
+
+    // Auto-close menu mobile saat link diklik pake js dikit, juga ga usah diotak atik.
+    document.querySelectorAll('nav a').forEach(link => {
+      link.addEventListener('click', () => {
+        document.getElementById("menu-toggle").checked = false;
+      });
+    });
+  </script>
+</body>
+
+</html>
